@@ -1,0 +1,5 @@
+{
+  "name": "Conversational Translator",
+  "description": "An AI-powered translation app designed for natural, conversational language. It translates text to feel more like spoken dialogue, supports numerous languages, and allows users to favorite languages for quick access.",
+  "requestFramePermissions": []
+}
